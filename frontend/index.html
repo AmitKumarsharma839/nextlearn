@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AKS</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+<!-- NAVBAR -->
+<nav>
+    <h2>AKS</h2>
+    <ul id="mainNav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#signup">Signup</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="admin.html">Admin</a></li>
+    </ul>
+</nav>
+
+<div id="userWelcome" class="welcome-message" style="display:none; text-align:center; padding:12px; margin-top:12px;"></div>
+
+<!-- HOME -->
+<section id="home">
+    <div class="card">
+        <img src="assets/ghostly-apparition-isolated-on-transparent-background-png.webp" alt="Image">
+        <div class="card-content">
+            <p>A camera is one of the most important inventions in the field of science and technology, as it allows us to capture moments, preserve memories, and document reality. From its early beginnings to the modern digital devices we use today, the camera has undergone a remarkable transformation and has become an essential part of everyday life.
+              The basic function of a camera is to capture light and convert it into an image. Early cameras were simple devices known as camera obscura, which projected an inverted image onto a surface. Over time, advancements in optics and chemistry led to the development of film cameras, which used photographic film to store images. These cameras required careful handling, proper lighting, and manual adjustments to achieve good results.</p>
+            <table>
+                <tr><th>Name</th><th>Age</th></tr>
+                <tr><td>Aman</td><td>22</td></tr>
+                <tr><td>captain</td><td>24</td></tr>
+                <tr><td>hero</td><td>28</td></tr>
+                <tr><td>ironman</td><td>30</td></tr>
+                <tr><td>hulk</td><td>35</td></tr>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 style="text-align:center; margin-bottom:20px;">About Section</h2>
+
+    <div class="card-container">
+        <div class="small-card" data-url="card1">
+            <img src="assets/ghostly-apparition-isolated-on-transparent-background-png.webp" alt="Image">
+            <div>
+                <h4>Card 1</h4>
+                <p>Some information about this card.</p>
+            </div>
+        </div>
+
+        <div class="small-card">
+            <img src="assets/ghostly-apparition-isolated-on-transparent-background-png.webp" alt="Image">
+            <div>
+                <h4>Card 2</h4>
+                <p>Some information about this card.</p>
+            </div>
+        </div>
+
+        <div class="small-card">
+            <img src="assets/ghostly-apparition-isolated-on-transparent-background-png.webp" alt="Image">
+            <div>
+                <h4>Card 3</h4>
+                <p>Some information about this card.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 style="text-align:center;">Contact Us</h2>
+
+    <div class="contact-box">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button>Submit</button>
+    </div>
+</section>
+
+<section id="signup">
+    <h2 style="text-align:center;">Signup Form</h2> 
+      <div class="form-box">
+        <form id="signupForm">
+     <h2> Signup</h2>
+     <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required><br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required><br><br>
+    <label for="password">Password:</label>
+    <div class="password-row">
+        <input type="password" id="password" name="password" required>
+        <button type="button" class="show-password" data-target="password">Show</button>
+    </div>
+    <label for="confirm_password">Confirm Password:</label>
+    <div class="password-row">
+        <input type="password" id="confirm_password" name="confirm_password" required>
+        <button type="button" class="show-password" data-target="confirm_password">Show</button>
+    </div>
+    <p id="msg" class="message" aria-live="polite"></p>
+    <button type="submit">Submit</button>
+   </form>
+
+ <div id="welcomeMessage" class="welcome-message">
+        <h2>Thank you for being a member!</h2>
+         <p>Welcome to AKS. Your signup is complete.</p>
+ </div>
+   </div>
+</section>
+
+<!-- Login moved to separate page: login.html -->
+
+<div id="userModal" class="modal">
+    <div class="userModal">
+        <span id="closeModel"
+        class="close-btn">&times;</span>
+        <h2>Registered Users</h2>
+        <div class="modal-controls">
+            <input id="searchInput" type="search" placeholder="Search by name or email" aria-label="Search users">
+            <button id="searchBtn" type="button">Search</button>
+            <button id="refreshBtn" type="button">Refresh</button>
+            <button id="deleteBtn" type="button">Delete Selected</button>
+        </div>
+        <p> Total Users: <span id="usercount">0</span></p>
+           <table>
+            <thead>
+                <tr>
+                <th>No</th>
+                <th>Name</th>
+                <th>Email</th>
+                </tr>
+            </thead>
+            <tbody id="userTableBody"></tbody>
+           </table>
+    </div>
+</div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background: #f4f4f4;
+    }
+
+    /* NAVBAR */
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #333;
+        color: white;
+        padding: 15px 30px;
+        position: sticky;
+        top: 0;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+    }
+
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+    }
+
+    nav ul li a:hover {
+        color: #00adb5;
+    }
+
+    /* SECTIONS */
+    section {
+        padding: 60px 20px;
+        min-height: 100vh;
+    }
+
+    #home {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* CARD */
+    .card {
+        width: 400px;
+        height: 500px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        flex-shrink: 0;
+    }
+
+    .card-content {
+        padding: 15px;
+        overflow-y: auto;
+    } 
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+
+    table, th, td {
+        border: 1px solid #ccc;
+    }
+
+    th, td {
+        padding: 8px;
+        text-align: center;
+    }
+
+    th {
+        background: #333;
+        color: white;
+    }
+
+    /* ABOUT CARDS */
+    .card-container {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .small-card {
+        width: 250px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .small-card img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    .small-card div {
+        padding: 10px;
+    }
+
+    /* CONTACT */
+    .contact-box {
+        max-width: 400px;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    input, textarea {
+        width: 100%;
+        margin: 10px 0;
+        padding: 10px;
+    }
+
+    button {
+        padding: 10px;
+        background: #333;
+        color: white;
+        border: none;
+        cursor: pointer;
+    } 
+
+  .form-box{
+    display: grid;
+    gap: 1.5rem;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  #signupForm,
+  .welcome-message {
+    width: 100%;
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+
+  .password-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin: 10px 0 20px;
+  }
+
+  .password-row input {
+    margin: 0;
+  }
+
+  .show-password {
+    min-width: 70px;
+  }
+
+  .message {
+    display: none;
+    margin: 0 0 15px;
+    padding: 12px;
+    border-radius: 6px;
+    background: #ffe8e8;
+    color: #b00020;
+    font-weight: bold;
+  }
+
+  .message.show {
+    display: block;
+  }
+
+  .welcome-message {
+    display: none;
+    text-align: center;
+    background: #e9fff2;
+    color: #14532d;
+  }
+
+  .welcome-message.show {
+    display: block;
+  }
+
+  .modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    background: rgba(0,0,0,0.55);
+    padding: 40px 20px;
+  }
+
+  .userModal {
+    position: relative;
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+  }
+
+  .close-btn {
+    position: absolute;
+    top: 10px;
+    right: 16px;
+    font-size: 28px;
+    cursor: pointer;
+  }
+
+   /* card 1*/
+   .card1{ 
+    display: none;
+    text-align: center;
+    background-color: #2d2626;
+   }
+
+
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+        nav {
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .card {
+            width: 90%;
+            height: auto;
+        }
+
+        .card-container {
+            flex-direction: column;
+            align-items: center;
+        }
+    }

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel - AKS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+    <h2>AKS Admin</h2>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="admin.html">Admin</a></li>
+    </ul>
+</nav>
+
+<section id="admin-login-section">
+    <h2 style="text-align:center;">Admin Login</h2>
+    <div class="form-box">
+        <form id="adminLoginForm" autocomplete="off">
+            <label for="adminId">Admin ID:</label>
+            <input type="text" id="adminId" name="adminId" required>
+            <label for="adminPassword">Password:</label>
+            <input type="password" id="adminPassword" name="adminPassword" required>
+            <p id="adminMsg" class="message" aria-live="polite"></p>
+            <button type="submit">Login as Admin</button>
+        </form>
+    </div>
+</section>
+
+<section id="adminDashboard" style="display:none;">
+    <h2 style="text-align:center;">Admin Dashboard</h2>
+    <div class="form-box">
+        <div class="modal-controls">
+            <input id="adminSearchInput" type="search" placeholder="Search by name or email" aria-label="Search users">
+            <button id="adminSearchBtn" type="button">Search</button>
+            <button id="adminRefreshBtn" type="button">Refresh</button>
+            <button id="adminDeleteBtn" type="button">Delete Selected</button>
+            <button id="adminLogoutBtn" type="button">Logout</button>
+        </div>
+        <p>Total Users: <span id="adminUserCount">0</span></p>
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Joined</th>
+                </tr>
+            </thead>
+            <tbody id="adminUserTableBody"></tbody>
+        </table>
+    </div>
+</section>
+
+<script src="admin.js"></script>
+</body>
+</html>
